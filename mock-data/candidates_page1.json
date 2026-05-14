@@ -1,0 +1,185 @@
+[
+  {
+    "id": 11,
+    "first_name": "Maya",
+    "last_name": "Patel",
+    "company": "Northstar Health",
+    "title": "Senior Data Engineer",
+    "created_at": "2026-02-12T10:14:26.112Z",
+    "updated_at": "2026-05-12T18:22:00.000Z",
+    "last_activity": "2026-05-12T18:22:00.000Z",
+    "is_private": false,
+    "photo_url": null,
+    "attachments": [],
+    "application_ids": [101, 102],
+    "phone_numbers": [{ "value": "+1-415-555-0176", "type": "mobile" }],
+    "addresses": [{ "value": "San Francisco, CA, USA", "type": "current" }],
+    "email_addresses": [
+      { "value": "maya.patel@gmail.com", "type": "personal" },
+      { "value": "maya@northstarhealth.com", "type": "work" }
+    ],
+    "website_addresses": [{ "value": "https://portfolio.mayapatel.dev", "type": "personal" }],
+    "social_media_addresses": [{ "value": "https://linkedin.com/in/maya-patel" }],
+    "recruiter": {
+      "id": 7001,
+      "first_name": "Claire",
+      "last_name": "Ng",
+      "name": "Claire Ng",
+      "employee_id": "GH-EMP-7001"
+    },
+    "coordinator": {
+      "id": 7002,
+      "first_name": "Drew",
+      "last_name": "Morris",
+      "name": "Drew Morris",
+      "employee_id": "GH-EMP-7002"
+    },
+    "can_email": true,
+    "tags": ["Data Engineering", "Python", "Airflow"],
+    "applications": [
+      {
+        "id": 101,
+        "candidate_id": 11,
+        "prospect": false,
+        "applied_at": "2026-05-01T13:00:00.000Z",
+        "rejected_at": null,
+        "last_activity_at": "2026-05-12T18:22:00.000Z",
+        "location": { "address": "Remote - United States" },
+        "source": { "id": 16, "public_name": "LinkedIn" },
+        "credited_to": null,
+        "recruiter": {
+          "id": 7001,
+          "first_name": "Claire",
+          "last_name": "Ng",
+          "name": "Claire Ng",
+          "employee_id": "GH-EMP-7001"
+        },
+        "coordinator": {
+          "id": 7002,
+          "first_name": "Drew",
+          "last_name": "Morris",
+          "name": "Drew Morris",
+          "employee_id": "GH-EMP-7002"
+        },
+        "rejection_reason": null,
+        "rejection_details": null,
+        "jobs": [{ "id": 4001, "name": "Senior Data Engineer" }],
+        "job_post_id": 9101,
+        "status": "active",
+        "current_stage": { "id": 12, "name": "Onsite" },
+        "answers": [],
+        "prospective_office": null,
+        "prospective_department": null,
+        "prospect_detail": {
+          "prospect_pool": null,
+          "prospect_stage": null,
+          "prospect_owner": null
+        },
+        "attachments": []
+      },
+      {
+        "id": 102,
+        "candidate_id": 11,
+        "prospect": false,
+        "applied_at": "2026-03-20T11:10:00.000Z",
+        "rejected_at": "2026-04-02T15:10:00.000Z",
+        "last_activity_at": "2026-04-02T15:10:00.000Z",
+        "location": { "address": "Austin, TX, USA" },
+        "source": { "id": 21, "public_name": "Career Site" },
+        "credited_to": null,
+        "recruiter": null,
+        "coordinator": null,
+        "rejection_reason": {
+          "id": 1003,
+          "name": "Skills mismatch",
+          "type": { "id": 1, "name": "We rejected them" }
+        },
+        "rejection_details": null,
+        "jobs": [{ "id": 4015, "name": "Staff Data Platform Engineer" }],
+        "job_post_id": 9110,
+        "status": "rejected",
+        "current_stage": { "id": 7, "name": "Take-home" },
+        "answers": [],
+        "prospective_office": null,
+        "prospective_department": null,
+        "prospect_detail": {
+          "prospect_pool": null,
+          "prospect_stage": null,
+          "prospect_owner": null
+        },
+        "attachments": []
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "first_name": "Daniel",
+    "last_name": "Kim",
+    "company": "Riverbank Financial",
+    "title": "Product Manager",
+    "created_at": "2026-03-03T09:20:44.291Z",
+    "updated_at": "2026-05-11T09:45:00.000Z",
+    "last_activity": "2026-05-11T09:45:00.000Z",
+    "is_private": false,
+    "photo_url": null,
+    "attachments": [],
+    "application_ids": [201],
+    "phone_numbers": [{ "value": "+1-646-555-0188", "type": "mobile" }],
+    "addresses": [{ "value": "New York, NY, USA", "type": "home" }],
+    "email_addresses": [],
+    "website_addresses": [],
+    "social_media_addresses": [{ "value": "https://linkedin.com/in/daniel-kim-pm" }],
+    "recruiter": {
+      "id": 7011,
+      "first_name": "Monica",
+      "last_name": "Iyer",
+      "name": "Monica Iyer",
+      "employee_id": "GH-EMP-7011"
+    },
+    "coordinator": null,
+    "can_email": false,
+    "tags": ["Product", "B2B SaaS"],
+    "applications": [
+      {
+        "id": 201,
+        "candidate_id": 12,
+        "prospect": false,
+        "applied_at": "2026-05-04T16:12:00.000Z",
+        "rejected_at": null,
+        "last_activity_at": "2026-05-11T09:45:00.000Z",
+        "location": { "address": "New York, NY, USA" },
+        "source": { "id": 11, "public_name": "Referral" },
+        "credited_to": {
+          "id": 8101,
+          "first_name": "Anita",
+          "last_name": "Shah",
+          "name": "Anita Shah",
+          "employee_id": "GH-EMP-8101"
+        },
+        "recruiter": {
+          "id": 7011,
+          "first_name": "Monica",
+          "last_name": "Iyer",
+          "name": "Monica Iyer",
+          "employee_id": "GH-EMP-7011"
+        },
+        "coordinator": null,
+        "rejection_reason": null,
+        "rejection_details": null,
+        "jobs": [{ "id": 4020, "name": "Product Manager, Platform" }],
+        "job_post_id": 9120,
+        "status": "active",
+        "current_stage": { "id": 5, "name": "Hiring Manager Interview" },
+        "answers": [],
+        "prospective_office": null,
+        "prospective_department": null,
+        "prospect_detail": {
+          "prospect_pool": null,
+          "prospect_stage": null,
+          "prospect_owner": null
+        },
+        "attachments": []
+      }
+    ]
+  }
+]

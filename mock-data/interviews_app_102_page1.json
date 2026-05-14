@@ -1,0 +1,32 @@
+[
+  {
+    "id": 9101,
+    "application_id": 102,
+    "external_event_id": "evt_102_1",
+    "start": { "date_time": "2026-03-29T17:00:00.000Z" },
+    "end": { "date_time": "2026-03-29T17:30:00.000Z" },
+    "location": "Zoom",
+    "video_conferencing_url": "https://zoom.us/j/5551021",
+    "status": "complete",
+    "created_at": "2026-03-28T12:02:00.000Z",
+    "updated_at": "2026-03-29T17:35:00.000Z",
+    "interview": { "id": 41, "name": "Portfolio review" },
+    "organizer": {
+      "id": 7014,
+      "first_name": "Mina",
+      "last_name": "Cho",
+      "name": "Mina Cho",
+      "employee_id": "GH-EMP-7014"
+    },
+    "interviewers": [
+      {
+        "id": 4011,
+        "employee_id": "GH-EMP-4011",
+        "name": "Samir Rao",
+        "email": "samir.rao@example.com",
+        "response_status": "accepted",
+        "scorecard_id": 12088
+      }
+    ]
+  }
+]

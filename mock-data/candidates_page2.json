@@ -1,0 +1,207 @@
+[
+  {
+    "id": 13,
+    "first_name": "Elena",
+    "last_name": "Garcia",
+    "company": "Orbit Retail",
+    "title": "UX Researcher",
+    "created_at": "2026-01-26T12:41:00.003Z",
+    "updated_at": "2026-05-10T14:30:00.000Z",
+    "last_activity": "2026-05-10T14:30:00.000Z",
+    "is_private": false,
+    "photo_url": null,
+    "attachments": [],
+    "application_ids": [301],
+    "phone_numbers": [{ "value": "+1-312-555-0133", "type": "mobile" }],
+    "addresses": [{ "value": "Chicago, IL, USA", "type": "home" }],
+    "email_addresses": [{ "value": "elena.garcia@proton.me", "type": "personal" }],
+    "website_addresses": [{ "value": "https://elenagarcia.design", "type": "personal" }],
+    "social_media_addresses": [{ "value": "https://linkedin.com/in/elena-garcia-ux" }],
+    "recruiter": null,
+    "coordinator": {
+      "id": 7033,
+      "first_name": "Tariq",
+      "last_name": "Ali",
+      "name": "Tariq Ali",
+      "employee_id": "GH-EMP-7033"
+    },
+    "can_email": true,
+    "tags": ["UX", "Research"],
+    "applications": [
+      {
+        "id": 301,
+        "candidate_id": 13,
+        "prospect": false,
+        "applied_at": "2026-04-30T17:45:00.000Z",
+        "rejected_at": null,
+        "last_activity_at": "2026-05-10T14:30:00.000Z",
+        "location": { "address": "Remote - Canada" },
+        "source": { "id": 9, "public_name": "Indeed" },
+        "credited_to": null,
+        "recruiter": null,
+        "coordinator": {
+          "id": 7033,
+          "first_name": "Tariq",
+          "last_name": "Ali",
+          "name": "Tariq Ali",
+          "employee_id": "GH-EMP-7033"
+        },
+        "rejection_reason": null,
+        "rejection_details": null,
+        "jobs": [{ "id": 4030, "name": "Senior UX Researcher" }],
+        "job_post_id": 9130,
+        "status": "active",
+        "current_stage": { "id": 9, "name": "Final Interview" },
+        "answers": [],
+        "prospective_office": null,
+        "prospective_department": null,
+        "prospect_detail": {
+          "prospect_pool": null,
+          "prospect_stage": null,
+          "prospect_owner": null
+        },
+        "attachments": []
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "first_name": "Noah",
+    "last_name": "Bennett",
+    "company": "Aster Robotics",
+    "title": "Backend Engineer",
+    "created_at": "2026-05-01T06:03:16.772Z",
+    "updated_at": "2026-05-13T01:00:00.000Z",
+    "last_activity": "2026-05-13T01:00:00.000Z",
+    "is_private": false,
+    "photo_url": null,
+    "attachments": [],
+    "application_ids": [401],
+    "phone_numbers": [{ "value": "+1-206-555-0194", "type": "mobile" }],
+    "addresses": [{ "value": "Seattle, WA, USA", "type": "home" }],
+    "email_addresses": [{ "value": "noah.bennett@example.com", "type": "work" }],
+    "website_addresses": [],
+    "social_media_addresses": [],
+    "recruiter": {
+      "id": 7040,
+      "first_name": "Avery",
+      "last_name": "Chen",
+      "name": "Avery Chen",
+      "employee_id": "GH-EMP-7040"
+    },
+    "coordinator": {
+      "id": 7042,
+      "first_name": "Leah",
+      "last_name": "Park",
+      "name": "Leah Park",
+      "employee_id": "GH-EMP-7042"
+    },
+    "can_email": true,
+    "tags": ["Node.js", "Distributed Systems"],
+    "applications": [
+      {
+        "id": 401,
+        "candidate_id": 14,
+        "prospect": false,
+        "applied_at": "2026-05-06T20:08:00.000Z",
+        "rejected_at": null,
+        "last_activity_at": "2026-05-13T01:00:00.000Z",
+        "location": { "address": "Seattle, WA, USA" },
+        "source": { "id": 17, "public_name": "Outbound Sourcing" },
+        "credited_to": {
+          "id": 8201,
+          "first_name": "Liam",
+          "last_name": "Ross",
+          "name": "Liam Ross",
+          "employee_id": "GH-EMP-8201"
+        },
+        "recruiter": {
+          "id": 7040,
+          "first_name": "Avery",
+          "last_name": "Chen",
+          "name": "Avery Chen",
+          "employee_id": "GH-EMP-7040"
+        },
+        "coordinator": {
+          "id": 7042,
+          "first_name": "Leah",
+          "last_name": "Park",
+          "name": "Leah Park",
+          "employee_id": "GH-EMP-7042"
+        },
+        "rejection_reason": null,
+        "rejection_details": null,
+        "jobs": [{ "id": 4040, "name": "Backend Engineer, Integrations" }],
+        "job_post_id": 9140,
+        "status": "active",
+        "current_stage": { "id": 4, "name": "Recruiter Screen" },
+        "answers": [],
+        "prospective_office": null,
+        "prospective_department": null,
+        "prospect_detail": {
+          "prospect_pool": null,
+          "prospect_stage": null,
+          "prospect_owner": null
+        },
+        "attachments": []
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "first_name": "",
+    "last_name": "Singh",
+    "company": "Lattice Works",
+    "title": "",
+    "created_at": "2026-02-02T08:30:00.000Z",
+    "updated_at": "2026-05-09T13:10:00.000Z",
+    "last_activity": "2026-05-09T13:10:00.000Z",
+    "is_private": true,
+    "photo_url": null,
+    "attachments": [],
+    "application_ids": [501],
+    "phone_numbers": [],
+    "addresses": [],
+    "email_addresses": [{ "value": "   ", "type": "personal" }],
+    "website_addresses": [],
+    "social_media_addresses": [],
+    "recruiter": null,
+    "coordinator": null,
+    "can_email": false,
+    "tags": ["Legacy Profile"],
+    "applications": [
+      {
+        "id": 501,
+        "candidate_id": 15,
+        "prospect": false,
+        "applied_at": "2026-04-15T12:00:00.000Z",
+        "rejected_at": "2026-05-09T13:10:00.000Z",
+        "last_activity_at": "2026-05-09T13:10:00.000Z",
+        "location": { "address": "Bengaluru, India" },
+        "source": { "id": 22, "public_name": "Imported" },
+        "credited_to": null,
+        "recruiter": null,
+        "coordinator": null,
+        "rejection_reason": {
+          "id": 1010,
+          "name": "Candidate withdrew",
+          "type": { "id": 2, "name": "They withdrew" }
+        },
+        "rejection_details": null,
+        "jobs": [{ "id": 4050, "name": "Data Analyst" }],
+        "job_post_id": 9150,
+        "status": "rejected",
+        "current_stage": { "id": 2, "name": "Application Review" },
+        "answers": [],
+        "prospective_office": null,
+        "prospective_department": null,
+        "prospect_detail": {
+          "prospect_pool": null,
+          "prospect_stage": null,
+          "prospect_owner": null
+        },
+        "attachments": []
+      }
+    ]
+  }
+]

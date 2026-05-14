@@ -1,0 +1,74 @@
+[
+  {
+    "id": 9401,
+    "application_id": 401,
+    "external_event_id": "evt_401_1",
+    "start": { "date_time": "2026-05-21T15:30:00.000Z" },
+    "end": { "date_time": "2026-05-21T16:15:00.000Z" },
+    "location": "Phone",
+    "video_conferencing_url": null,
+    "status": "scheduled",
+    "created_at": "2026-05-13T01:03:00.000Z",
+    "updated_at": "2026-05-13T01:03:00.000Z",
+    "interview": { "id": 71, "name": "Recruiter screen" },
+    "organizer": {
+      "id": 7040,
+      "first_name": "Avery",
+      "last_name": "Chen",
+      "name": "Avery Chen",
+      "employee_id": "GH-EMP-7040"
+    },
+    "interviewers": []
+  },
+  {
+    "id": 9402,
+    "application_id": 401,
+    "external_event_id": "evt_401_2",
+    "start": { "date_time": "2026-05-22T17:30:00.000Z" },
+    "end": { "date_time": "2026-05-22T18:00:00.000Z" },
+    "location": "Google Meet",
+    "video_conferencing_url": "https://meet.google.com/def-ghij-klm",
+    "status": "scheduled",
+    "created_at": "2026-05-13T01:05:00.000Z",
+    "updated_at": "2026-05-13T01:05:00.000Z",
+    "interview": { "id": 72, "name": "   " },
+    "organizer": {
+      "id": 7042,
+      "first_name": "Leah",
+      "last_name": "Park",
+      "name": "Leah Park",
+      "employee_id": "GH-EMP-7042"
+    },
+    "interviewers": [
+      {
+        "id": 7100,
+        "employee_id": "GH-EMP-7100",
+        "name": "   ",
+        "email": "blank.name@example.com",
+        "response_status": "accepted",
+        "scorecard_id": null
+      }
+    ]
+  },
+  {
+    "id": 9403,
+    "application_id": 401,
+    "external_event_id": "evt_401_3",
+    "start": { "date_time": "not-a-real-time" },
+    "end": { "date_time": "not-a-real-time" },
+    "location": "N/A",
+    "video_conferencing_url": null,
+    "status": "scheduled",
+    "created_at": "2026-05-13T01:06:00.000Z",
+    "updated_at": "2026-05-13T01:06:00.000Z",
+    "interview": { "id": 73, "name": "Bad time data case" },
+    "organizer": {
+      "id": 7042,
+      "first_name": "Leah",
+      "last_name": "Park",
+      "name": "Leah Park",
+      "employee_id": "GH-EMP-7042"
+    },
+    "interviewers": []
+  }
+]
