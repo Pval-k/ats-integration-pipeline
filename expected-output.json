@@ -1,0 +1,77 @@
+[
+  {
+    "candidate_name": "Maya Patel",
+    "candidate_email": "maya.patel@gmail.com",
+    "current_role": "Senior Data Engineer at Northstar Health",
+    "current_stage": "Onsite",
+    "upcoming_interviews": [
+      {
+        "date": "2026-05-16",
+        "time": "4:00 PM",
+        "interviewer": "Priya Nair",
+        "type": "Technical deep dive"
+      },
+      {
+        "date": "2026-05-20",
+        "time": null,
+        "interviewer": "Unassigned",
+        "type": "Onsite panel"
+      }
+    ]
+  },
+  {
+    "candidate_name": "Daniel Kim",
+    "candidate_email": null,
+    "current_role": "Product Manager at Riverbank Financial",
+    "current_stage": "Hiring Manager Interview",
+    "upcoming_interviews": [
+      {
+        "date": "2026-05-17",
+        "time": "8:00 PM",
+        "interviewer": "Rachel Wong",
+        "type": "Hiring manager interview"
+      }
+    ]
+  },
+  {
+    "candidate_name": "Elena Garcia",
+    "candidate_email": "elena.garcia@proton.me",
+    "current_role": "UX Researcher at Orbit Retail",
+    "current_stage": "Final Interview",
+    "upcoming_interviews": [
+      {
+        "date": "2026-05-18",
+        "time": null,
+        "interviewer": "Alicia Gomez, Nikhil Sethi",
+        "type": "Virtual onsite"
+      }
+    ]
+  },
+  {
+    "candidate_name": "Noah Bennett",
+    "candidate_email": "noah.bennett@example.com",
+    "current_role": "Backend Engineer at Aster Robotics",
+    "current_stage": "Recruiter Screen",
+    "upcoming_interviews": [
+      {
+        "date": "2026-05-21",
+        "time": "3:30 PM",
+        "interviewer": "Unassigned",
+        "type": "Recruiter screen"
+      },
+      {
+        "date": "2026-05-22",
+        "time": "5:30 PM",
+        "interviewer": "Unassigned",
+        "type": "Unknown"
+      }
+    ]
+  },
+  {
+    "candidate_name": "Singh",
+    "candidate_email": null,
+    "current_role": "Lattice Works",
+    "current_stage": null,
+    "upcoming_interviews": []
+  }
+]
