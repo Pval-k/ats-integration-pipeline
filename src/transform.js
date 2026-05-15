@@ -11,12 +11,12 @@ export function buildCandidateOutput(candidate, upcomingRaw) {
   };
 }
 
-//empty string if no name
+//null if no usable name parts
 function formatCandidateName(candidate) {
   const parts = [candidate.first_name, candidate.last_name].filter((p) =>
     String(p || "").trim(),
   );
-  return parts.length ? parts.map((p) => String(p).trim()).join(" ") : "";
+  return parts.length ? parts.map((p) => String(p).trim()).join(" ") : null;
 }
 
 //pick the first email from the email_addresses array otherwise null
@@ -74,13 +74,13 @@ function formatInterviewers(interviewers) {
   return names.length ? names.join(", ") : UNASSIGNED;
 }
 
-//returns empty string for date and null for time if no start is provided
+//null date/time when unknown or invalid start
 function formatInterviewDateAndTime(start) {
-  if (!start) return { date: "", time: null };
+  if (!start) return { date: null, time: null };
 
   if (start.date_time) {
     const d = new Date(start.date_time);
-    if (Number.isNaN(d.getTime())) return { date: "", time: null };
+    if (Number.isNaN(d.getTime())) return { date: null, time: null };
     return {
       date: d.toISOString().slice(0, 10),
       time: d.toLocaleTimeString("en-US", {
@@ -92,8 +92,9 @@ function formatInterviewDateAndTime(start) {
     };
   }
 
-  if (start.date) return { date: String(start.date).slice(0, 10), time: null };
-  return { date: "", time: null };
+  if (start.date)
+    return { date: String(start.date).slice(0, 10), time: null };
+  return { date: null, time: null };
 }
 
 //upcoming means either a specific time in the future or a date in the future, else false
