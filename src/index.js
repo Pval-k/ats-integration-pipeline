@@ -2,6 +2,7 @@ import 'dotenv/config';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { buildHarvestAuthorizationHeader } from './providers/greenhouseApiUtils.js';
 import { buildCandidateOutput, isUpcomingInterview } from './transform.js';
 import { createGreenhouseMockProvider } from './providers/greenhouseMockDataProvider.js';
 
@@ -16,7 +17,8 @@ async function main() {
     process.exit(1);
   }
 
-  const provider = createGreenhouseMockProvider();
+  const authorizationHeader = buildHarvestAuthorizationHeader(apiKey);
+  const provider = createGreenhouseMockProvider({ authorizationHeader, apiKey });
   const candidates = await provider.listCandidatesAll();
   const now = new Date();
   const output = [];

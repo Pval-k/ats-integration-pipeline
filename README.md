@@ -32,4 +32,4 @@ Run `npm start` and open `output/integration-output.json`. You should see candid
 diff expected-output.json output/integration-output.json
 ```
 
-No output from `diff` means they match. 
+No output from `diff` means they match.
